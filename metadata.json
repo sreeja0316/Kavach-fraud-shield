@@ -1,0 +1,8 @@
+{
+  "name": "Kavach: Digital Arrest & Coercion Shield",
+  "description": "Spot and stop the hook stage of AI-powered impersonation scams—fake Police, CBI, Customs, or Bank Digital Arrest calls and WhatsApp threats—before any money or data is lost.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
